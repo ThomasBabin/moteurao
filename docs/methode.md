@@ -9,7 +9,7 @@ Cette page ne garde que ce qui est propre à MoteurAO.
 
 ## Le niveau d'exigence suit l'enjeu
 
-Les contrôles de MoteurAO sont les plus sévères de l'atelier : un mémoire part chez un acheteur public au nom d'un client, et une erreur peut coûter un marché. D'où les règles qui ne se négocient pas : rien de non validé ne part chez le client, et tout ce que le mémoire affirme vient des pièces de l'entreprise ([décisions](decisions.md)).
+Les contrôles de MoteurAO sont les plus sévères de l'atelier : un mémoire part chez un acheteur public au nom d'un client, et une erreur peut coûter un marché. D'où les règles qui ne se négocient pas : rien de non validé ne part chez le client, et le mémoire s'écrit à partir du dossier de consultation et des pièces de l'entreprise. Avant toute remise, il est relu contre ces pièces : la consigne est de signaler ce qu'aucune pièce n'établit, pour que l'entreprise le complète, plutôt que de l'inventer. Un mémoire que la vérification refuse est repris par Thomas avant tout envoi ; le client relit, complète et signe avant de déposer ([décisions](decisions.md)).
 
 ## Juger un mémoire comme le ferait l'acheteur
 

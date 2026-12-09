@@ -61,7 +61,7 @@ Un modèle de mémoire réutilisé d'un dossier à l'autre ne règle rien : il n
 
 1. **Il dépose** le dossier de l'appel d'offres et ses propres pièces (références, moyens, qualifications, CV). Ses pièces générales ne se déposent qu'une fois.
 2. **Il voit ce que l'acheteur attend** : les critères de notation, les exigences, les pièces à fournir.
-3. **Il reçoit son mémoire technique**, au format Word pour le reprendre, écrit avec ses documents et ses mots. Rien n'y est affirmé qui ne vienne de ses pièces.
+3. **Il reçoit son mémoire technique**, au format Word pour le reprendre, écrit avec ses documents et ses mots. Il est relu contre ses pièces ; ce qu'aucune pièce ne donne lui est signalé, à compléter.
 4. **Il ne reçoit qu'un mémoire vérifié** : si la vérification n'est pas concluante, Thomas reprend le dossier et le client est prévenu du délai.
 5. **Il prépare son dépôt** : passages à relire, pièces manquantes, offre et candidature rassemblées. Il relit, il signe, il dépose.
 
