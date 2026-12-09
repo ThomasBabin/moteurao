@@ -5,7 +5,7 @@
 > Ce dépôt est une vitrine. Le code source de l'application est privé et n'y figure pas.
 > Tous droits réservés.
 
-Conçu et piloté par **Thomas Babin**, ingénieur de formation, entrepreneur et manager.
+Je suis **Thomas Babin**, ingénieur de formation, entrepreneur et manager ; j'ai conçu MoteurAO et je le pilote.
 
 > « J'interviens à l'intersection de la stratégie, des opérations et de la technologie pour structurer les organisations, améliorer leur performance et accompagner leur changement d'échelle. »
 
@@ -62,7 +62,7 @@ Un modèle de mémoire réutilisé d'un dossier à l'autre ne règle rien : il n
 1. **Il dépose** le dossier de l'appel d'offres et ses propres pièces (références, moyens, qualifications, CV). Ses pièces générales ne se déposent qu'une fois.
 2. **Il voit ce que l'acheteur attend** : les critères de notation, les exigences, les pièces à fournir.
 3. **Il reçoit son mémoire technique**, au format Word pour le reprendre, écrit avec ses documents et ses mots. Il est relu contre ses pièces ; ce qu'aucune pièce ne donne lui est signalé, à compléter.
-4. **Il ne reçoit qu'un mémoire vérifié** : si la vérification n'est pas concluante, Thomas reprend le dossier et le client est prévenu du délai.
+4. **Il ne reçoit qu'un mémoire vérifié** : si la vérification n'est pas concluante, je reprends le dossier et le client est prévenu du délai.
 5. **Il prépare son dépôt** : passages à relire, pièces manquantes, offre et candidature rassemblées. Il relit, il signe, il dépose.
 
 Vue d'ensemble : [docs/architecture.md](docs/architecture.md).
@@ -89,7 +89,7 @@ Mesurés le **9 décembre 2026**, hors comptes d'essai et de démonstration sauf
 
 **Opérations : une qualité tenue par des règles écrites, pas par la bonne volonté.** Rien de non validé ne part chez le client. Les données des clients ne servent à entraîner aucune IA. Chaque décision et chaque incident sont consignés avec leur motif ([décisions](docs/decisions.md)).
 
-**Technologie : construire, et faire construire.** L'application est développée par des agents d'IA que Thomas pilote, selon la même organisation et la même méthode que [SignalAO](https://github.com/ThomasBabin/signalao) ([organisation : diriger une équipe d'agents](https://github.com/ThomasBabin/signalao/blob/main/docs/organisation.md), [méthode](docs/methode.md)).
+**Technologie : construire, et faire construire.** L'application est développée par des agents d'IA que je pilote, selon la même organisation et la même méthode que [SignalAO](https://github.com/ThomasBabin/signalao) ([organisation : diriger une équipe d'agents](https://github.com/ThomasBabin/signalao/blob/main/docs/organisation.md), [méthode](docs/methode.md)).
 
 ![Page d'accueil de MoteurAO](images/moteurao-accueil-pieges-dce.png)
 *La page d'accueil publique de MoteurAO : les pièges d'un dossier de consultation, et un test en 5 questions pour évaluer son risque.*
@@ -103,7 +103,7 @@ Mesurés le **9 décembre 2026**, hors comptes d'essai et de démonstration sauf
 
 ## À propos
 
-Thomas Babin préside JBT Engineering, l'entreprise qu'il a fondée, qui développe des solutions d'IA et d'automatisation appliquées aux processus métiers.
+Je préside JBT Engineering, l'entreprise que j'ai fondée, qui développe des solutions d'IA et d'automatisation appliquées aux processus métiers.
 
 MoteurAO est une activité de JBT Engineering. Ses clients sont les entreprises du bâtiment et les bureaux d'études qui répondent aux appels d'offres publics. [SignalAO](https://github.com/ThomasBabin/signalao) en est le canal de prospection et la veille : il repère, pour chaque entreprise, les appels d'offres ouverts qui correspondent à son métier.
 

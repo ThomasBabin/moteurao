@@ -6,7 +6,7 @@ Pour chacune : ce qui a été décidé pour le client, et pourquoi. Les dates so
 
 ## 1. Rien de non validé ne part chez le client
 
-**Décision (14 et 17 novembre).** Le client ne reçoit qu'un mémoire validé. Thomas l'a fixé ainsi : « le client ne doit pas recevoir de version non validée ». Si la vérification n'est pas concluante, le client ne reçoit rien d'inachevé : Thomas est alerté, le dossier est repris, et le client est prévenu du délai.
+**Décision (14 et 17 novembre).** Le client ne reçoit qu'un mémoire validé. Je l'ai fixé ainsi : « le client ne doit pas recevoir de version non validée ». Si la vérification n'est pas concluante, le client ne reçoit rien d'inachevé : je suis alerté, le dossier est repris, et le client est prévenu du délai.
 
 **Pourquoi.** Un mémoire déposé engage l'entreprise devant l'acheteur. Un mémoire en retard se rattrape ; un mémoire faux, déposé, ne se rattrape pas.
 
@@ -36,7 +36,7 @@ Pour chacune : ce qui a été décidé pour le client, et pourquoi. Les dates so
 
 **Décision (17 novembre).** MoteurAO n'écrit jamais le mémoire de deux concurrents sur le même lot d'un même appel d'offres : le lot revient au premier client qui s'engage. Votre mémoire vous ressemble ; ce qui vous est propre ne sert qu'à vous.
 
-**Pourquoi.** Thomas : faire autrement serait « risqué éthiquement et, même, juridiquement ». Un client doit pouvoir confier son dossier sans craindre qu'il serve à un concurrent.
+**Pourquoi.** Comme je l'ai écrit, faire autrement serait « risqué éthiquement et, même, juridiquement ». Un client doit pouvoir confier son dossier sans craindre qu'il serve à un concurrent.
 
 **Suite.** Avant d'accepter une commande, on vérifie que le lot n'est pas déjà pris.
 

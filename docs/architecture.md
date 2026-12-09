@@ -17,7 +17,7 @@ flowchart LR
 | **Espace client** | Un dossier par appel d'offres ; ses pièces générales déposées une seule fois et réutilisées. |
 | **Analyse** | Ce que l'acheteur exige, comment il note, ce qu'il faut fournir. |
 | **Rédaction** | Un mémoire écrit avec ses documents et ses mots, qui répond à ce que l'acheteur a demandé. |
-| **Vérification** | Aucun mémoire non validé ne lui est remis ; à défaut, Thomas reprend le dossier. |
+| **Vérification** | Aucun mémoire non validé ne lui est remis ; à défaut, je reprends le dossier. |
 | **Remise** | Le mémoire au format Word, les passages à relire, les pièces manquantes, l'offre et la candidature rassemblées. |
 
 ## Données des clients
